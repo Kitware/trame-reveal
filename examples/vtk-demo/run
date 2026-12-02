@@ -5,7 +5,7 @@
 #
 # dependencies = [
 #   "vtk-demo[trame]",
-#   "trame-reveal>=1.0.2",
+#   "trame-reveal>=1.1",
 #   "vtk==9.7.20261101.dev0",
 # ]
 #

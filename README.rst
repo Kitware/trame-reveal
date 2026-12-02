@@ -106,7 +106,7 @@ To easily integrate Trame applications in slides generated on slides.com:
 
    2. Copy the CSS content from step 2 into a blank file (skip step 1). You can optionally use the style.css file under examples/slides_com/$
    3. Copy the HTML content from step 3 into a blank file. You can optionally use the index.html file under examples/slides_com
-   4. Either run :code:`python ./src/trame/tools/fetch.py [path_to_copied_html] [path_to_copied_css] [output_html_path] [output_css_path]`* or manually:
+   4. Either run :code:`python ./src/trame/tools/fetch.py [path_to_copied_html] [path_to_copied_css] [output_html_path] [output_css_path]`\* or manually:
 
       1. Remove the <style> and </style> lines at the top and bottom of the file
       2. Replace all <iframe></iframe> occurrences by <reveal-trame-app name="..." /> with the name you want to associate with the application.
