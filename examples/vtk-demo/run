@@ -5,7 +5,7 @@
 #
 # dependencies = [
 #   "vtk-demo[trame]",
-#   "trame-reveal>=1.1",
+#   "trame-reveal>=1.1.1",
 #   "vtk==9.7.20261101.dev0",
 # ]
 #
@@ -17,6 +17,7 @@ from pathlib import Path
 from trame.tools.reveal import SlideViewer
 from vtk_demo.apps.trame.asteroid_impact import AsteroidImpact
 from vtk_demo.apps.trame.volume_rendering import VolumeRenderingDemo
+from vtk_demo.apps.trame.live_processing import LiveProcessing
 
 def main():
     app = SlideViewer(
@@ -30,6 +31,10 @@ def main():
     app.register_app(
         name="medical",
         app=VolumeRenderingDemo,
+    )
+    app.register_app(
+        name="filter",
+        app=LiveProcessing,
     )
     app.server.start()
 

@@ -48,8 +48,7 @@ build-backend = "hatchling.build"
 [tool.hatch.build]
 include = [
   "/src/**/*.py",
-  "/src/trame_reveal/**/*.js",
-  "/src/trame_reveal/**/*.css",
+  "/src/trame_reveal/module/serve/**",
 ]
 
 [tool.hatch.build.targets.wheel]
