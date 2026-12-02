@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.1.1 (2026-12-02)
+
+### Bug Fixes
+
+- **readme**: Syntax issue
+  ([`cc21ef8`](https://github.com/Kitware/trame-reveal/commit/cc21ef8bc414090dbedf354216a63ce46d203856))
+
+
 ## v1.1.0 (2026-12-02)
 
 ### Bug Fixes
