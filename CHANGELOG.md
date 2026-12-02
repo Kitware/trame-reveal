@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.1.2 (2026-12-02)
+
+### Bug Fixes
+
+- **bundling**: Properly add theme assets
+  ([`7d18c1e`](https://github.com/Kitware/trame-reveal/commit/7d18c1ecc47a3ef0a8db7488e970ef1e4783b732))
+
+
 ## v1.1.1 (2026-12-02)
 
 ### Bug Fixes
