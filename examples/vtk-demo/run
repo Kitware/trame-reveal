@@ -1,0 +1,37 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+#
+# requires-python = ">=3.10"
+#
+# dependencies = [
+#   "vtk-demo[trame]",
+#   "trame-reveal>=1.0.2",
+#   "vtk==9.7.20261101.dev0",
+# ]
+#
+# [[tool.uv.index]]
+# url = "https://wheels.vtk.org"
+#
+# ///
+from pathlib import Path
+from trame.tools.reveal import SlideViewer
+from vtk_demo.apps.trame.asteroid_impact import AsteroidImpact
+from vtk_demo.apps.trame.volume_rendering import VolumeRenderingDemo
+
+def main():
+    app = SlideViewer(
+        content=Path(__file__).with_name("slides.html"),
+        theme="kitware",
+    )
+    app.register_app(
+        name="asteroid",
+        app=AsteroidImpact,
+    )
+    app.register_app(
+        name="medical",
+        app=VolumeRenderingDemo,
+    )
+    app.server.start()
+
+if __name__ == "__main__":
+    main()
